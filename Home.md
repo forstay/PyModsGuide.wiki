@@ -2,7 +2,7 @@
 
 [1. Pre Science](https://github.com/forstay/PyModsGuide/wiki/1.-Pre-Science)
 
-[2. First Handcrafted Science]
+[2. Handcrafted Science](https://github.com/forstay/PyModsGuide/wiki/2.-Handcrafted-Science)
 
 [3. Red Science]
 
