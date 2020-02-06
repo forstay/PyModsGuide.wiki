@@ -4,6 +4,6 @@
 
 [2. Handcrafted Science](https://github.com/forstay/PyModsGuide/wiki/2.-Handcrafted-Science)
 
-[3. Red Science]
+[3. Red Science](https://github.com/forstay/PyModsGuide/wiki/3.-Red-Science)
 
 [4. Green Science]
